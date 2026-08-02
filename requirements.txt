@@ -1,0 +1,8 @@
+Flask==2.3.3
+aiohttp==3.9.1
+aiofiles==23.2.1
+requests==2.31.0
+urllib3==2.1.0
+python-telegram-bot==20.7
+uvicorn==0.24.0
+fastapi==0.104.1
